@@ -1,0 +1,16 @@
+Problem 05: Average of Five Numbers
+
+Write a C++ program that asks the user to enter five numbers, stores them in a vector, and displays their average.
+
+Requirements:
+1. Create a vector to store five numbers.
+2. Use a loop to read the five numbers from the user.
+3. Use a loop to calculate their total.
+4. Display the average as a decimal number.
+
+Sample Output:
+Enter 5 numbers: 2 4 6 8 10
+Average: 6
+
+Difficulty: Beginner
+Topics: Vectors, loops, numeric types.

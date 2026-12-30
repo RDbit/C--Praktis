@@ -1,0 +1,16 @@
+Problem 04: Sum from One to N with a Function
+
+Write a C++ program that asks the user for a positive integer N and displays the sum of all whole numbers from 1 through N. Put the summing work in a function that receives N and returns the sum.
+
+Requirements:
+1. Use an integer variable to store N.
+2. Create a function that accepts N and returns the sum from 1 through N.
+3. Use a loop inside the function to calculate the sum.
+4. Call the function from main and display the returned sum.
+
+Sample Output:
+Enter a positive integer: 5
+Sum from 1 to 5: 15
+
+Difficulty: Beginner
+Topics: Functions, parameters, return values, for loops.

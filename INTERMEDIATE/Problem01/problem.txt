@@ -1,0 +1,18 @@
+Problem 01: Student Grade Record
+
+Write a C++ program that stores one student's name and three test scores in a struct. Ask the user to enter the information, then display the student's name and average score.
+
+Requirements:
+1. Define a struct with a string for the student's name and three integer test scores.
+2. Read the student's full name and scores from the user.
+3. Calculate the average using a decimal type so fractional averages are preserved.
+4. Display the name and average.
+
+Sample Output:
+Enter student name: Alex Rivera
+Enter three test scores: 80 90 100
+Student: Alex Rivera
+Average: 90
+
+Difficulty: Intermediate
+Topics: Structs, strings, input/output, arithmetic.

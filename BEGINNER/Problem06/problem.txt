@@ -1,0 +1,17 @@
+Problem 06: Count Vowels in a Sentence
+
+Write a C++ program that asks the user for a sentence and displays how many vowels it contains. Count a, e, i, o, and u in either uppercase or lowercase.
+
+Requirements:
+1. Store the sentence in a string.
+2. Use getline so the input can contain spaces.
+3. Use a loop to examine each character.
+4. Count uppercase and lowercase vowels.
+5. Display the total vowel count.
+
+Sample Output:
+Enter a sentence: C++ is fun!
+Vowel count: 2
+
+Difficulty: Beginner
+Topics: Strings, getline, loops, character comparisons.

@@ -1,0 +1,16 @@
+Problem 03: Count from One to N
+
+Write a C++ program that asks the user for a positive integer N, then displays every whole number from 1 through N.
+
+Requirements:
+1. Use an integer variable to store N.
+2. Ask the user to enter a positive integer.
+3. Use a loop to count from 1 through N.
+4. Display the numbers in order on one line.
+
+Sample Output:
+Enter a positive integer: 5
+Counting: 1 2 3 4 5
+
+Difficulty: Beginner
+Topics: Variables, cin, cout, for loops.

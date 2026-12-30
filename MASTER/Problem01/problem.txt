@@ -1,0 +1,28 @@
+Problem 01: Expense Tracker with File Storage
+
+Create a small expense tracker. The program should let the user enter expenses, show the expenses entered during the current run, and save them to a text file when the program exits.
+
+Requirements:
+1. Define an Expense class with a description and an amount.
+2. Store the expenses in a vector.
+3. Show a simple menu that lets the user add an expense, list expenses, or quit.
+4. When quitting, write each expense's description and amount to expenses.txt, with one expense per line.
+5. Check that the output file opened successfully before writing to it.
+
+Sample Session:
+1. Add expense
+2. List expenses
+3. Save and quit
+Choose an option: 1
+Description: Notebook
+Amount: 4.50
+Expense added.
+
+1. Add expense
+2. List expenses
+3. Save and quit
+Choose an option: 3
+Expenses saved to expenses.txt.
+
+Difficulty: Master
+Topics: Classes, vectors, menus, file output, basic error handling.

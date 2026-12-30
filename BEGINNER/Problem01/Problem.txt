@@ -1,0 +1,21 @@
+Problem 01: Odd or Even Number Checker
+
+Write a C++ program that asks the user to enter an integer. The program must determine whether the entered number is odd or even and display the appropriate result.
+
+Requirements:
+1. Use int to store the number.
+2. Use cin to accept user input.
+3. Use cout to display the result.
+4. Use the modulus operator (%) to determine whether the number is odd or even.
+5. Use if-else statements to make the decision.
+Sample Output:
+Enter a number: 15
+15 is an odd number.
+
+
+Enter a number: 24
+24 is an even number.
+
+
+Difficulty: Beginner
+Topic: Variables, Input/Output, Arithmetic Operators, If-Else.
